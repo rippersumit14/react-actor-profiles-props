@@ -1,0 +1,17 @@
+/* Glassmorphism card styling for your actors */
+.user-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 2rem;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+  border: 1px solid rgba(255,255,255,0.2);
+  max-width: 400px;
+  margin: 1rem auto;
+}
+
+.avatar { width: 100px; height: 100px; border-radius: 50%; }
+.actor-name { font-size: 2rem; font-weight: bold; margin: 1rem 0; }
+.actor-age { color: #666; margin-bottom: 1rem; }
+.movies-list { list-style: none; padding: 0; }
+.movies-list li { margin: 0.5rem 0; color: #007bff; }
